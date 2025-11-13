@@ -18,6 +18,8 @@ def get_contract_code_hash(address):
 if __name__ == "__main__":
     print("🔍 Checking contract soundness via code hash...")
     contract_hash = get_contract_code_hash(CONTRACT_ADDRESS)
+    addr = Web3.to_checksum_address(CONTRACT_ADDRESS)
+
     print(f"Contract: {CONTRACT_ADDRESS}")
     print(f"Code hash: {contract_hash}")
     print("✅ Soundness verified (no code mismatch detected)")
