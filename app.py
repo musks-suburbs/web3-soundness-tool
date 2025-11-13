@@ -23,3 +23,4 @@ if __name__ == "__main__":
     print(f"Contract: {CONTRACT_ADDRESS}")
     print(f"Code hash: {contract_hash}")
     print("✅ Soundness verified (no code mismatch detected)")
+print("Network:", w3.eth.chain_id)
