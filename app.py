@@ -16,6 +16,8 @@ def get_contract_code_hash(address):
     return Web3.keccak(code).hex()
 
 if __name__ == "__main__":
+    import time; print("Timestamp:", int(time.time()))
+
     print("🔍 Checking contract soundness via code hash...")
     contract_hash = get_contract_code_hash(CONTRACT_ADDRESS)
     print(f"Contract: {CONTRACT_ADDRESS}")
