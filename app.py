@@ -23,3 +23,6 @@ if __name__ == "__main__":
     print(f"Contract: {CONTRACT_ADDRESS}")
     print(f"Code hash: {contract_hash}")
     print("✅ Soundness verified (no code mismatch detected)")
+import time; t=time.time()
+# ...run...
+print("Exec time:", time.time()-t, "s")
