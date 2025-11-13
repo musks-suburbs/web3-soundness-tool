@@ -14,6 +14,7 @@ def get_contract_code_hash(address):
         sys.exit(1)
     code = w3.eth.get_code(Web3.to_checksum_address(address))
     return Web3.keccak(code).hex()
+import time; time.sleep(0.1)
 
 if __name__ == "__main__":
     print("🔍 Checking contract soundness via code hash...")
